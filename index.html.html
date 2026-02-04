@@ -1,0 +1,506 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MopQuest - NYC Professional Plumbing Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .animate-marquee {
+            animation: marquee 25s linear infinite;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+</head>
+<body class="antialiased text-slate-600">
+
+    <!-- Navigation -->
+    <nav class="absolute top-0 left-0 w-full z-50 border-b border-white/10 bg-slate-900/30 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2 text-white">
+                <div class="bg-orange-500 p-1.5 rounded-lg flex items-center justify-center">
+                    <iconify-icon icon="solar:wrench-linear" width="20" height="20" class="text-white"></iconify-icon>
+                </div>
+                <span class="text-xl font-semibold tracking-tight">MopQuest</span>
+            </div>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#" class="text-sm font-medium text-white hover:text-orange-400 transition-colors">Home</a>
+                <a href="#" class="text-sm font-medium text-white/80 hover:text-white transition-colors">About</a>
+                <a href="#" class="text-sm font-medium text-white/80 hover:text-white transition-colors">Services</a>
+                <a href="#" class="text-sm font-medium text-white/80 hover:text-white transition-colors">Emergency</a>
+                <a href="#" class="text-sm font-medium text-white/80 hover:text-white transition-colors">Blog</a>
+                <a href="#" class="text-sm font-medium text-white/80 hover:text-white transition-colors">Contact</a>
+            </div>
+
+            <button class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-2.5 rounded-full text-sm font-medium transition-all flex items-center gap-2">
+                (212) 537-3877
+                <iconify-icon icon="solar:phone-calling-linear" width="16" height="16"></iconify-icon>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-[850px] flex items-center pt-20 overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://s3-media0.fl.yelpcdn.com/bphoto/atzGztCOuotAx5BrJVxaCA/l.jpg" alt="MopQuest Plumbing Van NYC" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-r from-sky-950/95 via-sky-900/85 to-sky-900/30"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 w-full grid lg:grid-cols-2 gap-16 items-center">
+            
+            <!-- Hero Left Content -->
+            <div class="space-y-8">
+                <span class="text-orange-400 font-medium tracking-wide uppercase text-sm">#1 Rated Plumber in NYC</span>
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-semibold text-white tracking-tight leading-[1.1]">
+                    Mastering Flow in the Heart of Manhattan.
+                </h1>
+                <p class="text-lg text-slate-300 max-w-lg leading-relaxed font-light">
+                    24-hour plumbing service serving the entire NYC region. From clogged toilets to main line repairs, we fix it right.
+                </p>
+                
+                <div class="flex items-center gap-4 pt-4">
+                    <div class="flex -space-x-4">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=64&amp;h=64" class="w-12 h-12 rounded-full border-2 border-sky-900" alt="Avatar">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=64&amp;h=64" class="w-12 h-12 rounded-full border-2 border-sky-900" alt="Avatar">
+                        <div class="w-12 h-12 rounded-full border-2 border-sky-900 bg-orange-500 flex items-center justify-center text-white text-xs font-semibold">1k+</div>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1">
+                            <span class="text-2xl font-semibold text-white">4.8</span>
+                            <div class="flex text-orange-500 items-center">
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+                            </div>
+                        </div>
+                        <p class="text-slate-300 text-xs font-light">Thousands of issues fixed successfully</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Form -->
+            <div class="glass-panel p-8 md:p-10 rounded-2xl text-white">
+                <h3 class="text-2xl font-semibold tracking-tight mb-2">Request NYC Service</h3>
+                <p class="text-slate-300 text-sm mb-8 font-light">Book an appointment for your home or office in New York. Fast response, professional results.</p>
+                
+                <form class="space-y-6">
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="space-y-1">
+                            <label class="text-xs font-medium text-slate-300">First name</label>
+                            <input type="text" class="w-full bg-transparent border-b border-slate-400/50 focus:border-white outline-none py-2 transition-colors text-sm font-light" placeholder="">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-medium text-slate-300">Last name</label>
+                            <input type="text" class="w-full bg-transparent border-b border-slate-400/50 focus:border-white outline-none py-2 transition-colors text-sm font-light" placeholder="">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="space-y-1">
+                            <label class="text-xs font-medium text-slate-300">Email Address</label>
+                            <input type="email" class="w-full bg-transparent border-b border-slate-400/50 focus:border-white outline-none py-2 transition-colors text-sm font-light" placeholder="">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-medium text-slate-300">Phone No</label>
+                            <input type="tel" class="w-full bg-transparent border-b border-slate-400/50 focus:border-white outline-none py-2 transition-colors text-sm font-light" placeholder="">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="space-y-1">
+                            <label class="text-xs font-medium text-slate-300">Borough</label>
+                            <input type="text" class="w-full bg-transparent border-b border-slate-400/50 focus:border-white outline-none py-2 transition-colors text-sm font-light" placeholder="e.g. Manhattan">
+                        </div>
+                        <div class="space-y-1 relative">
+                            <label class="text-xs font-medium text-slate-300">Service Type</label>
+                            <select class="w-full bg-transparent border-b border-slate-400/50 focus:border-white outline-none py-2 transition-colors text-sm appearance-none text-white font-light">
+                                <option class="text-slate-900">Emergency Repair</option>
+                                <option class="text-slate-900">Water Heater</option>
+                                <option class="text-slate-900">Drain Cleaning</option>
+                                <option class="text-slate-900">Installation</option>
+                            </select>
+                            <iconify-icon icon="solar:alt-arrow-down-linear" class="absolute right-0 bottom-3 text-slate-300 pointer-events-none" width="16"></iconify-icon>
+                        </div>
+                    </div>
+
+                    <div class="space-y-1 pt-2">
+                        <label class="text-xs font-medium text-slate-300">Describe the issue</label>
+                        <textarea rows="1" class="w-full bg-transparent border-b border-slate-400/50 focus:border-white outline-none py-2 transition-colors text-sm resize-none font-light"></textarea>
+                    </div>
+
+                    <button type="button" class="w-full bg-orange-500 hover:bg-orange-600 text-white font-medium py-3 rounded-full mt-4 transition-colors">
+                        Get Free Estimate
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Scrolling Banner -->
+    <div class="bg-sky-950 py-6 overflow-hidden whitespace-nowrap border-b border-sky-900">
+        <div class="flex items-center gap-12 text-white font-medium text-lg md:text-xl tracking-tight animate-marquee justify-center opacity-80">
+            <span>24 Hour Plumbing Service</span>
+            <span class="text-orange-500">•</span>
+            <span>Water Heater Repair</span>
+            <span class="text-orange-500">•</span>
+            <span>Clogged Toilets &amp; Bath</span>
+            <span class="text-orange-500">•</span>
+            <span>Sewer and Drain</span>
+            <span class="text-orange-500">•</span>
+            <span>Main Lines &amp; Pipes</span>
+            <span class="text-orange-500">•</span>
+            <span>Leak Detection</span>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center md:border-r border-slate-200">
+                    <p class="text-4xl md:text-5xl font-semibold text-sky-950 mb-2">24<span class="text-orange-500 text-2xl align-top">h</span></p>
+                    <p class="text-slate-500 text-sm font-medium">Emergency Service</p>
+                </div>
+                <div class="text-center md:border-r border-slate-200">
+                    <p class="text-4xl md:text-5xl font-semibold text-sky-950 mb-2">1k<span class="text-orange-500 text-2xl align-top">+</span></p>
+                    <p class="text-slate-500 text-sm font-medium">Issues Fixed in NYC</p>
+                </div>
+                <div class="text-center md:border-r border-slate-200">
+                    <p class="text-4xl md:text-5xl font-semibold text-sky-950 mb-2">100<span class="text-orange-500 text-2xl align-top">%</span></p>
+                    <p class="text-slate-500 text-sm font-medium">Satisfaction Rate</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-4xl md:text-5xl font-semibold text-sky-900 mb-2">NY<span class="text-orange-500 text-2xl align-top">C</span></p>
+                    <p class="text-slate-500 text-sm font-medium">Serving All Regions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="bg-slate-50 py-24">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="inline-block bg-sky-100 text-sky-700 text-xs font-semibold px-3 py-1 rounded-full mb-6">OUR HISTORY</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold text-sky-950 tracking-tight leading-tight mb-8">
+                    Successful Plumbing Solutions in New York
+                </h2>
+                <p class="text-slate-500 text-lg mb-8 font-light leading-relaxed">
+                    Our professional plumbers and associates have fixed successfully 1000's of plumbing issues in New York. We are located in Manhattan and serve the entire NYC region with integrity and speed.
+                </p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="bg-green-500 rounded-full p-1 flex items-center justify-center">
+                            <iconify-icon icon="solar:check-read-linear" width="16" height="16" class="text-white stroke-[3]"></iconify-icon>
+                        </div>
+                        <span class="text-xl text-sky-900 font-medium">Licensed &amp; Insured</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="bg-green-500 rounded-full p-1 flex items-center justify-center">
+                            <iconify-icon icon="solar:check-read-linear" width="16" height="16" class="text-white stroke-[3]"></iconify-icon>
+                        </div>
+                        <span class="text-xl text-sky-900 font-medium">Prompt &amp; Clean Service</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="bg-green-500 rounded-full p-1 flex items-center justify-center">
+                            <iconify-icon icon="solar:check-read-linear" width="16" height="16" class="text-white stroke-[3]"></iconify-icon>
+                        </div>
+                        <span class="text-xl text-sky-900 font-medium">Standard Plumbing</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="bg-green-500 rounded-full p-1 flex items-center justify-center">
+                            <iconify-icon icon="solar:check-read-linear" width="16" height="16" class="text-white stroke-[3]"></iconify-icon>
+                        </div>
+                        <span class="text-xl text-sky-900 font-medium">Plumbing &amp; Heating</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative">
+                <div class="aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                    <img src="https://s3-media0.fl.yelpcdn.com/bphoto/feRFn3cwGxM5JqTgwZd4Kw/l.jpg" alt="Plumber fixing sink" class="w-full h-full object-cover">
+                </div>
+                <!-- Decorative Badge -->
+                <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-lg flex items-center gap-3">
+                    <div class="bg-orange-100 p-2 rounded-full text-orange-600">
+                        <iconify-icon icon="solar:clock-circle-linear" width="24" height="24"></iconify-icon>
+                    </div>
+                    <div>
+                        <p class="text-xs text-slate-500 font-medium uppercase tracking-wide">Response Time</p>
+                        <p class="text-lg font-bold text-sky-950">Under 1 Hour</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <span class="inline-block bg-orange-100 text-orange-600 text-xs font-semibold px-3 py-1 rounded-full mb-4">OUR SPECIALTIES</span>
+                <h2 class="text-3xl md:text-4xl font-semibold text-sky-950 tracking-tight mb-4">
+                    Complete Care for Your Home &amp; Office
+                </h2>
+                <p class="text-lg text-slate-500 leading-relaxed font-light">
+                    From 300 E 61st St to the edges of the boroughs, MopQuest handles all your plumbing needs.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-xl border border-transparent hover:border-slate-100 hover:shadow-xl transition-all duration-300 group">
+                    <span class="text-sky-800 font-medium text-sm mb-4 block">01.</span>
+                    <div class="mb-6">
+                        <iconify-icon icon="solar:flame-linear" width="40" height="40" class="text-sky-700"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-sky-950 mb-3 group-hover:text-orange-500 transition-colors">Water Heater Repair</h3>
+                    <p class="text-slate-500 leading-relaxed font-light">Expert installation and repair for all types of water heating systems to ensure hot water year-round.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-xl border border-transparent hover:border-slate-100 hover:shadow-xl transition-all duration-300 group">
+                    <span class="text-sky-800 font-medium text-sm mb-4 block">02.</span>
+                    <div class="mb-6">
+                        <iconify-icon icon="solar:bath-linear" width="40" height="40" class="text-sky-700"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-sky-950 mb-3 group-hover:text-orange-500 transition-colors">Clogged Toilets &amp; Bath</h3>
+                    <p class="text-slate-500 leading-relaxed font-light">Fast unclogging services to restore functionality to your bathrooms without the mess.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-xl border border-transparent hover:border-slate-100 hover:shadow-xl transition-all duration-300 group">
+                    <span class="text-sky-800 font-medium text-sm mb-4 block">03.</span>
+                    <div class="mb-6">
+                        <iconify-icon icon="solar:water-linear" width="40" height="40" class="text-sky-700"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-sky-950 mb-3 group-hover:text-orange-500 transition-colors">Leaks &amp; Pipe Repair</h3>
+                    <p class="text-slate-500 leading-relaxed font-light">Detection and repair of hidden leaks in walls, ceilings, or underground to prevent water damage.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-xl border border-transparent hover:border-slate-100 hover:shadow-xl transition-all duration-300 group">
+                    <span class="text-sky-800 font-medium text-sm mb-4 block">04.</span>
+                    <div class="mb-6">
+                        <iconify-icon icon="solar:washing-machine-linear" width="40" height="40" class="text-sky-700"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-sky-950 mb-3 group-hover:text-orange-500 transition-colors">Sewer &amp; Drain</h3>
+                    <p class="text-slate-500 leading-relaxed font-light">Professional sewer line cleaning and drain clearing to keep your system flowing freely.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-xl border border-transparent hover:border-slate-100 hover:shadow-xl transition-all duration-300 group">
+                    <span class="text-sky-800 font-medium text-sm mb-4 block">05.</span>
+                    <div class="mb-6">
+                        <iconify-icon icon="solar:city-linear" width="40" height="40" class="text-sky-700"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-sky-950 mb-3 group-hover:text-orange-500 transition-colors">Main Lines</h3>
+                    <p class="text-slate-500 leading-relaxed font-light">Heavy-duty repair and replacement for main water and sewer lines in NYC infrastructure.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-xl border border-transparent hover:border-slate-100 hover:shadow-xl transition-all duration-300 group">
+                    <span class="text-sky-800 font-medium text-sm mb-4 block">06.</span>
+                    <div class="mb-6">
+                        <iconify-icon icon="solar:home-smile-linear" width="40" height="40" class="text-sky-700"></iconify-icon>
+                    </div>
+                    <h3 class="text-xl font-semibold text-sky-950 mb-3 group-hover:text-orange-500 transition-colors">Plumbing &amp; Heating</h3>
+                    <p class="text-slate-500 leading-relaxed font-light">Integrated services to ensure your heating systems and plumbing work in perfect harmony.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-orange-100 text-orange-600 text-xs font-semibold px-3 py-1 rounded-full mb-4">FAQ</span>
+                <h2 class="text-3xl md:text-4xl font-semibold text-sky-950 tracking-tight">
+                    Frequently asked questions
+                </h2>
+                <p class="text-slate-500 mt-4 text-lg font-light">Clear answers about our NYC plumbing services and coverage areas.</p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Active Item -->
+                <div class="bg-slate-100 rounded-lg p-6">
+                    <div class="flex justify-between items-start cursor-pointer">
+                        <h3 class="font-semibold text-sky-950 text-lg">Do you offer 24-hour service?</h3>
+                        <iconify-icon icon="solar:minus-circle-linear" class="text-slate-400" width="24"></iconify-icon>
+                    </div>
+                    <p class="mt-3 text-slate-500 leading-relaxed font-light">
+                        Yes, MopQuest offers 24-hour plumbing services for emergencies. We understand that leaks and clogs don't wait for business hours.
+                    </p>
+                </div>
+
+                <!-- Inactive Items -->
+                <div class="bg-slate-50 rounded-lg p-6 hover:bg-slate-100 transition-colors cursor-pointer group">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-semibold text-sky-950 text-lg group-hover:text-sky-800">Where are you located?</h3>
+                        <iconify-icon icon="solar:add-circle-linear" class="text-slate-400" width="24"></iconify-icon>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-lg p-6 hover:bg-slate-100 transition-colors cursor-pointer group">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-semibold text-sky-950 text-lg group-hover:text-sky-800">Do you service the entire NYC region?</h3>
+                        <iconify-icon icon="solar:add-circle-linear" class="text-slate-400" width="24"></iconify-icon>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-lg p-6 hover:bg-slate-100 transition-colors cursor-pointer group">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-semibold text-sky-950 text-lg group-hover:text-sky-800">Do you handle main line repairs?</h3>
+                        <iconify-icon icon="solar:add-circle-linear" class="text-slate-400" width="24"></iconify-icon>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery / Blog Section -->
+    <section class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-12">
+                <span class="inline-block bg-orange-100 text-orange-600 text-xs font-semibold px-3 py-1 rounded-full mb-4">GALLERY</span>
+                <h2 class="text-3xl md:text-4xl font-semibold text-sky-950 tracking-tight mb-4">
+                    Our Recent Projects
+                </h2>
+                <p class="text-lg text-slate-500 font-light">
+                    A glimpse into the quality work we deliver across New York City.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Blog 1 -->
+                <div class="group relative h-[400px] rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://s3-media0.fl.yelpcdn.com/bphoto/Vd2CDVdZ-ljVWpHonP8fzw/l.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="Water Heater Installation">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <div class="flex items-center gap-4 text-xs text-white/80 mb-3">
+                            <span class="flex items-center gap-1"><iconify-icon icon="solar:calendar-linear"></iconify-icon> Manhattan</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2 leading-tight">Water Heater Installation</h3>
+                        <span class="inline-block text-white/90 text-sm border-b border-white/40 pb-0.5 group-hover:border-white transition-colors">View Details</span>
+                    </div>
+                </div>
+
+                <!-- Blog 2 -->
+                <div class="group relative h-[400px] rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://s3-media0.fl.yelpcdn.com/bphoto/dyEA3jIC8EartlAYqhtSSA/l.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="Toilet Installation">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <div class="flex items-center gap-4 text-xs text-white/80 mb-3">
+                            <span class="flex items-center gap-1"><iconify-icon icon="solar:calendar-linear"></iconify-icon> Brooklyn</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2 leading-tight">Modern Bathroom Fixtures</h3>
+                        <span class="inline-block text-white/90 text-sm border-b border-white/40 pb-0.5 group-hover:border-white transition-colors">View Details</span>
+                    </div>
+                </div>
+
+                <!-- Blog 3 -->
+                <div class="group relative h-[400px] rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://s3-media0.fl.yelpcdn.com/bphoto/yMOh1PA-gBZ7H9dpCixDXA/l.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="MopQuest Service Van">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <div class="flex items-center gap-4 text-xs text-white/80 mb-3">
+                            <span class="flex items-center gap-1"><iconify-icon icon="solar:calendar-linear"></iconify-icon> Queens</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2 leading-tight">Mobile Service Fleet</h3>
+                        <span class="inline-block text-white/90 text-sm border-b border-white/40 pb-0.5 group-hover:border-white transition-colors">View Details</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center gap-2 mt-8">
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-sky-900"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-sky-950 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="space-y-6">
+                    <div class="flex items-center gap-2">
+                        <div class="bg-orange-500 p-1.5 rounded-lg flex items-center justify-center">
+                            <iconify-icon icon="solar:wrench-linear" width="20" height="20" class="text-white"></iconify-icon>
+                        </div>
+                        <span class="text-xl font-semibold tracking-tight">MopQuest</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed font-light">
+                        We handle repairs &amp; maintenance for all appliances with expertise &amp; efficiency. Your trusted NYC plumber.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold text-white mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-sm text-slate-400 font-light">
+                        <li><a href="#" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1 h-1 bg-slate-500 rounded-full"></span> Home</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1 h-1 bg-slate-500 rounded-full"></span> About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1 h-1 bg-slate-500 rounded-full"></span> Services</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1 h-1 bg-slate-500 rounded-full"></span> Pricing</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors flex items-center gap-2"><span class="w-1 h-1 bg-slate-500 rounded-full"></span> Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Us -->
+                <div>
+                    <h4 class="font-semibold text-white mb-6">Contact Us</h4>
+                    <ul class="space-y-4 text-sm text-slate-400 font-light">
+                        <li class="flex items-center gap-3">
+                            <iconify-icon icon="solar:phone-calling-linear" width="18"></iconify-icon>
+                            +1 212-537-3877
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <iconify-icon icon="solar:letter-linear" width="18"></iconify-icon>
+                            help@mopquest.com
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Office Location -->
+                <div>
+                    <h4 class="font-semibold text-white mb-6">Location</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed font-light flex items-start gap-2">
+                        <iconify-icon icon="solar:map-point-linear" width="18" class="mt-0.5 shrink-0"></iconify-icon>
+                        300 E 61st St,<br>
+                        New York, NY 10065
+                    </p>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-xs text-slate-500 font-light">Copyright © 2025 MopQuest Plumber NYC, All Rights Reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors"><iconify-icon icon="brandico:twitter-bird" width="16"></iconify-icon></a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors"><iconify-icon icon="brandico:facebook" width="16"></iconify-icon></a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors"><iconify-icon icon="brandico:instagram" width="16"></iconify-icon></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body></html>
